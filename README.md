@@ -47,6 +47,8 @@ The workbook has 80 blank rows and a worked example. It compares the numbers you
 
 ## Try a branching version
 
+**[Would Kit know that?](continuity-check/)** Try eight lines of dialogue on paper or in Codex. In the last scene Kit says the same six words on both paths. Only one path gives Kit the evidence to back them up.
+
 [Choose Mara’s path in the free FableTree demo](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=readme#story-demo). Take the key in one version and climb the ridge in the other. What can Mara do in the next scene on each path? No sign-in required.
 
 This exercise is from [FableTree](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=footer#features). In your own story you can record changes at specific events and [follow a character’s progress](https://fabletree.dev/help/worldbuilding/progression). The worksheets stand alone. There’s no automatic import or sync.
