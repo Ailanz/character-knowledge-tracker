@@ -2,6 +2,8 @@
 
 A free character knowledge tracker for novelists, mystery writers and anyone juggling multiple points of view. Catch the moment someone acts on a secret they haven’t learned yet.
 
+**[Try the blue lantern exercise on FableTree](https://fabletree.dev/help/worldbuilding/character-knowledge-tracker?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=readme_guide)** or take a worksheet straight into your draft.
+
 **[Download the Excel tracker](https://github.com/Ailanz/character-knowledge-tracker/raw/refs/heads/main/character-knowledge-tracker.xlsx)** · **[Get the fillable PDF](https://github.com/Ailanz/character-knowledge-tracker/raw/refs/heads/main/character-knowledge-worksheet.pdf)** · **[Copy the Markdown template](template.md)**
 
 All three work offline. You can keep your draft on your own device.
@@ -45,7 +47,7 @@ The workbook has 80 blank rows and a worked example. It compares the numbers you
 
 ## Try a branching version
 
-[Choose Mara’s path in the free FableTree demo](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=readme#story-demo). Take the key, then climb the ridge. What can Mara do in one version that she can’t do in the other? No sign-in required.
+[Choose Mara’s path in the free FableTree demo](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=readme#story-demo). Take the key in one version and climb the ridge in the other. What can Mara do in the next scene on each path? No sign-in required.
 
 This exercise is from [FableTree](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=footer#features). In your own story you can record changes at specific events and [follow a character’s progress](https://fabletree.dev/help/worldbuilding/progression). The worksheets stand alone. There’s no automatic import or sync.
 
