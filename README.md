@@ -53,4 +53,8 @@ The workbook has 80 blank rows and a worked example. It compares the numbers you
 
 This exercise is from [FableTree](https://fabletree.dev/?utm_source=github&utm_medium=referral&utm_campaign=who_knows_what&utm_content=footer#features). In your own story you can record changes at specific events and [follow a character’s progress](https://fabletree.dev/help/worldbuilding/progression). The worksheets stand alone. There’s no automatic import or sync.
 
+## Plan the rest of your story bible
+
+If you need more than a knowledge tracker, use the free [Story Bible Starter Worksheet on FableTree](https://fabletree.dev/help/worldbuilding/story-bible). It includes a printable PDF and editable Markdown for world rules, lasting facts, event changes, alternate paths and reveal timing. Both are free to download without signing in and work offline. Use the tracker above when you need more detailed scene-by-scene knowledge checks.
+
 For a workshop, share this page and let everyone make a private copy. Keep unpublished drafts out of public issues and pull requests.
